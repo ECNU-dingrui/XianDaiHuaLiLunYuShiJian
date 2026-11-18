@@ -1,0 +1,27 @@
+# LaTeX 构建产物
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fls
+*.fdb_latexmk
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.xdv
+*.nav
+*.snm
+*.vrb
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
+
+# 构建目录
+build/
+plagiarism/
